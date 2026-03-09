@@ -1,0 +1,192 @@
+[
+    {
+        "category": "Design & Visuals",
+        "items": [
+            {
+                "title": "Figma",
+                "link": "https://www.figma.com/",
+                "icon": "/assets/icons/Figma.svg"
+            },
+            {
+                "title": "Sketch",
+                "link": "https://www.sketch.com/",
+                "icon": "/assets/icons/Sketch.svg"
+            },
+            {
+                "title": "Freepik",
+                "link": "https://www.freepik.com/",
+                "icon": "/assets/icons/Freepik.svg"
+            },
+            {
+                "title": "Pexels",
+                "link": "https://www.pexels.com/",
+                "icon": "/assets/icons/Pexels.svg"
+            },
+            {
+                "title": "Pixabay",
+                "link": "https://www.pixabay.com/",
+                "icon": "/assets/icons/Pixabay.svg"
+            },
+            {
+                "title": "Unsplash",
+                "link": "https://www.unsplash.com/",
+                "icon": "/assets/icons/Unsplash.svg"
+            },
+            {
+                "title": "Undraw",
+                "link": "https://undraw.co/",
+                "icon": "/assets/icons/Undraw.svg"
+            }
+        ]
+    },
+    {
+        "category": "Google Workspace",
+        "items": [
+            {
+                "title": "Google Docs",
+                "link": "https://docs.google.com/",
+                "icon": "/assets/icons/Google Docs.svg"
+            },
+            {
+                "title": "Google Sheets",
+                "link": "https://sheets.google.com/",
+                "icon": "/assets/icons/Google Sheets.svg"
+            },
+            {
+                "title": "Google Slides",
+                "link": "https://slides.google.com/",
+                "icon": "/assets/icons/Google Slides.svg"
+            },
+            {
+                "title": "Google Drive",
+                "link": "https://drive.google.com/",
+                "icon": "/assets/icons/google-drive.svg"
+            },
+            {
+                "title": "Gmail",
+                "link": "https://mail.google.com/",
+                "icon": "/assets/icons/Google Gmail.svg"
+            },
+            {
+                "title": "Google Calendar",
+                "link": "https://calendar.google.com/",
+                "icon": "/assets/icons/Google Calendar.svg"
+            },
+            {
+                "title": "Google Meet",
+                "link": "https://meet.google.com/",
+                "icon": "/assets/icons/Google Meet.svg"
+            }
+        ]
+    },
+    {
+        "category": "Productivity",
+        "items": [
+            {
+                "title": "Microsoft Word",
+                "link": "https://www.office.com/launch/word",
+                "icon": "/assets/icons/Microsoft Word.svg"
+            },
+            {
+                "title": "Microsoft Excel",
+                "link": "https://www.office.com/launch/excel",
+                "icon": "/assets/icons/Microsoft Excel.svg"
+            },
+            {
+                "title": "Microsoft PowerPoint",
+                "link": "https://www.office.com/launch/powerpoint",
+                "icon": "/assets/icons/Microsoft Powerpoint.svg"
+            },
+            {
+                "title": "OneDrive",
+                "link": "https://onedrive.live.com/",
+                "icon": "/assets/icons/One Drive.svg"
+            },
+            {
+                "title": "Google Maps",
+                "link": "https://maps.google.com/",
+                "icon": "/assets/icons/Google Maps.svg"
+            },
+            {
+                "title": "DuckDuckGo",
+                "link": "https://duckduckgo.com/",
+                "icon": "/assets/icons/Duckduck Go.svg"
+            }
+        ]
+    },
+    {
+        "category": "Artificial Intelligence",
+        "items": [
+            {
+                "title": "Gemini",
+                "link": "https://gemini.google.com/",
+                "icon": "/assets/icons/Gemini.svg"
+            },
+            {
+                "title": "ChatGPT",
+                "link": "https://chatgpt.com/",
+                "icon": "/assets/icons/ChatGPT.svg"
+            },
+            {
+                "title": "Claude",
+                "link": "https://claude.ai/",
+                "icon": "/assets/icons/Claude.svg"
+            },
+            {
+                "title": "DeepSeek",
+                "link": "https://www.deepseek.com/",
+                "icon": "/assets/icons/Deepseek.svg"
+            },
+            {
+                "title": "Perplexity",
+                "link": "https://www.perplexity.ai/",
+                "icon": "/assets/icons/Perplexity.svg"
+            },
+            {
+                "title": "GitHub Copilot",
+                "link": "https://github.com/features/copilot",
+                "icon": "/assets/icons/github copilot.svg"
+            },
+            {
+                "title": "Microsoft Copilot",
+                "link": "https://copilot.microsoft.com/",
+                "icon": "/assets/icons/Microsoft Copilot.svg"
+            }
+        ]
+    },
+    {
+        "category": "Development & Cloud",
+        "items": [
+            {
+                "title": "GitHub",
+                "link": "https://github.com/",
+                "icon": "/assets/icons/github-octocat.svg"
+            },
+            {
+                "title": "GitLab",
+                "link": "https://gitlab.com/",
+                "icon": "/assets/icons/gitlab.svg"
+            },
+            {
+                "title": "Firebase",
+                "link": "https://firebase.google.com/",
+                "icon": "/assets/icons/Firebase.svg"
+            },
+            {
+                "title": "Supabase",
+                "link": "https://supabase.com/",
+                "icon": "/assets/icons/Supabase.svg"
+            },
+            {
+                "title": "Google Cloud",
+                "link": "https://cloud.google.com/",
+                "icon": "/assets/icons/Google Cloud.svg"
+            },
+            {
+                "title": "Google Colab",
+                "link": "https://colab.research.google.com/",
+                "icon": "/assets/icons/Google Colab.svg"
+            }
+        ]
+    }
+]

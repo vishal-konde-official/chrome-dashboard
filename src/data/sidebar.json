@@ -1,0 +1,33 @@
+{
+    "importantLinks": [
+        {
+            "title": "UI Brief",
+            "link": "https://docs.google.com/document/d/example",
+            "icon": "/assets/icons/Google Docs.svg"
+        },
+        {
+            "title": "Project Timesheet",
+            "link": "https://docs.google.com/spreadsheets/d/example",
+            "icon": "/assets/icons/Google Sheets.svg"
+        },
+        {
+            "title": "Design Specs",
+            "link": "https://www.figma.com/file/example",
+            "icon": "/assets/icons/Figma.svg"
+        }
+    ],
+    "meetings": [
+        {
+            "title": "Daily Standup",
+            "link": "https://meet.google.com/abc-defg-hij",
+            "icon": "/assets/icons/Google Meet.svg",
+            "time": "10:00 AM"
+        },
+        {
+            "title": "Project Sync",
+            "link": "https://meet.google.com/xyz-pdq-rst",
+            "icon": "/assets/icons/Google Meet.svg",
+            "time": "02:30 PM"
+        }
+    ]
+}
